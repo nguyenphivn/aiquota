@@ -1,7 +1,5 @@
 # aiquota
 
-I only **vibecode** this project.
-
 A tiny terminal dashboard for your **weekly** Claude Code and Codex quota — with a
 pace marker that tells you whether you are burning through the week faster or
 slower than you should.
